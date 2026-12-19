@@ -1,0 +1,12 @@
+*.exe
+*.o
+*.out
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.a
+*.so
+*.dll
+*.dylib

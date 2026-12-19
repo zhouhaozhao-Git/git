@@ -1,0 +1,45 @@
+{
+    "tasks": [
+        {
+            "label": "C/C++: 编译并运行 (UTF-8)",
+            "type": "shell",
+            "command": "cmd",
+            "args": [
+                "/c",
+                "chcp 65001 >nul && \"D:\\APP\\MinGW-w64\\mingw64\\bin\\g++.exe\" -std=c++17 -Wall -fexec-charset=UTF-8 \"${file}\" -o \"${fileDirname}\\${fileBasenameNoExtension}.exe\" && \"${fileDirname}\\${fileBasenameNoExtension}.exe\""
+            ],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "一键编译并以 UTF-8 运行，中文不乱码"
+        },
+        {
+            "type": "cppbuild",
+            "label": "C/C++: g++.exe build active file",
+            "command": "D:\\APP\\MinGW-w64\\mingw64\\bin\\g++.exe",
+            "args": [
+                "-fdiagnostics-color=always",
+                "-g",
+                "${file}",
+                "-o",
+                "${fileDirname}\\${fileBasenameNoExtension}.exe"
+            ],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": "build",
+            "detail": "仅编译，不运行（原默认任务，保留备用）"
+        }
+    ],
+    "version": "2.0.0"
+}
